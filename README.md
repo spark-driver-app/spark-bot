@@ -4,7 +4,7 @@ Spark Bot is a term commonly used by delivery drivers when searching for softwar
 
 ## Official Spark Bot Website
 
-**https://sparkgrabber.com/**
+**https://sparkdriverbot.com/**
 
 The official Spark Bot website contains:
 
@@ -33,7 +33,7 @@ Spark Bot provides Android-based automation tools and configurable driver prefer
 
 Learn more:
 
-➡️ https://sparkgrabber.com/
+➡️ https://sparkdriverbot.com/
 
 ---
 
@@ -41,7 +41,7 @@ Learn more:
 
 The latest Spark Bot APK is available from:
 
-https://sparkgrabber.com/
+https://sparkdriverbot.com/
 
 Always download the most recent version directly from the official website.
 
@@ -87,7 +87,7 @@ Spark Bot Grabber is a common search phrase used by drivers looking for Spark Dr
 
 Official downloads are available at:
 
-https://sparkgrabber.com/
+https://sparkdriverbot.com/
 
 ### Is Spark Bot affiliated with Walmart?
 
@@ -101,23 +101,23 @@ Spark Bot is an independent software project and is not affiliated with Walmart 
 
 ### Official Website
 
-https://sparkgrabber.com/
+https://sparkdriverbot.com/
 
 ### Spark Bot Download
 
-https://sparkgrabber.com/
+https://sparkdriverbot.com/
 
 ### Spark Bot APK
 
-https://sparkgrabber.com/
+https://sparkdriverbot.com/
 
 ### Spark Driver Bot
 
-https://sparkgrabber.com/
+https://sparkdriverbot.com/
 
 ### Spark Automation
 
-https://sparkgrabber.com/
+https://sparkdriverbot.com/
 
 ---
 
@@ -146,4 +146,4 @@ Walmart®, Spark®, and Spark Driver® are trademarks of their respective owners
 
 For the official Spark Bot website, downloads, documentation, and updates visit:
 
-https://sparkgrabber.com/
+https://sparkdriverbot.com/
